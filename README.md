@@ -4,7 +4,6 @@ IT Professional | Endpoint, Network & Cloud Administration
 
 I support endpoints, networks, and cloud systems for a 14-location grocery chain, working across Microsoft 365, Azure, and Intune. I also design and build websites for local businesses.
 
-Portfolio · LinkedIn · Email
 
 What I work with
 Cloud and endpoint: Microsoft 365, Entra ID, Intune, Autopilot, Conditional Access
