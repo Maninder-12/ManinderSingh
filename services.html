@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT &amp; Web Services | Maninder Singh</title>
+
+  <!-- SEO + link previews (LinkedIn, iMessage, Slack, etc.) -->
+  <meta name="description" content="Freelance IT and web services from Maninder Singh: managed IT and help desk, security assessments, office setup and cabling, network troubleshooting, Microsoft 365 consulting, and web design." />
+  <link rel="canonical" href="https://maninder-12.github.io/services.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://maninder-12.github.io/services.html" />
+  <meta property="og:title" content="IT &amp; Web Services | Maninder Singh" />
+  <meta property="og:description" content="Freelance IT and web services from Maninder Singh: managed IT and help desk, security assessments, office setup and cabling, network troubleshooting, Microsoft 365 consulting, and web design." />
+  <meta property="og:image" content="https://maninder-12.github.io/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Maninder Singh, IT Professional: Endpoint, Network &amp; Cloud Administration" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0077cc" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="favicon.png" type="image/png" sizes="64x64" />
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Apply saved/system theme before the page paints (avoids a light flash in dark mode) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Load the hero assets early -->
+  <link rel="preload" href="it-room.webp" as="image" type="image/webp" />
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="nav-name" href="./">Maninder Singh</a>
+      <ul class="nav-links">
+        <li><a href="./">Home</a></li>
+        <li><a href="./#experience">Experience</a></li>
+        <li><a href="./#projects">Projects</a></li>
+        <li><a href="./#certifications">Certifications</a></li>
+        <li><a href="./#skills">Skills</a></li>
+        <li><a href="./#education">Education</a></li>
+        <li><a href="./#testimonials">Testimonials</a></li>
+        <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </nav>
+
+  <main class="container" id="top">
+    <section class="hero page-head">
+      <h1>IT &amp; Web Services</h1>
+      <p>Freelance IT support, consulting, and web development for businesses.</p>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="card" id="services">
+      <h2>What I Offer</h2>
+      <p class="svc-hint">Click any service to see what's included.</p>
+      <div class="grid services-grid">
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">Managed IT &amp; Help Desk<span class="chev" aria-hidden="true"></span></h3>
+            <p>Ongoing remote and on-site support for your team: help desk tickets, patching, monitoring, and user onboarding and offboarding.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Tiered L1/L2 help desk with ticket tracking, prioritization, and defined response times</li>
+            <li>RMM agent deployment (N-able N-central) for 24/7 endpoint health monitoring and proactive alerting</li>
+            <li>Automated OS and third-party patch management with scheduled maintenance windows and compliance reporting</li>
+            <li>Microsoft 365 and Entra ID identity lifecycle: joiner/mover/leaver provisioning, licensing, and access reviews</li>
+            <li>Device enrollment and policy enforcement through Intune, Autopilot, and Scalefusion MDM</li>
+            <li>Hardware and software asset inventory with lifecycle and end-of-life tracking</li>
+          </ul>
+        </details>
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">Security Assessments<span class="chev" aria-hidden="true"></span></h3>
+            <p>Vulnerability scans of your network and devices, with a plain-English report and a prioritized plan to fix what's found.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Authenticated vulnerability scanning of endpoints, servers, and network devices (ConnectSecure)</li>
+            <li>CVE findings ranked by CVSS severity, exploitability, and business impact</li>
+            <li>Microsoft 365 security posture review: Secure Score, MFA coverage, Conditional Access gaps, and legacy authentication</li>
+            <li>Microsoft Defender for Endpoint configuration and attack surface reduction (ASR) rule review</li>
+            <li>Firewall rule, open port, and external exposure analysis</li>
+            <li>Remediation roadmap with re-scan validation to confirm every fix</li>
+          </ul>
+        </details>
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">Office Setup &amp; Low-Voltage Cabling<span class="chev" aria-hidden="true"></span></h3>
+            <p>New office build-outs: low-voltage cabling runs, network drops, switches, and access points, plus secure staff and guest Wi-Fi.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Cat6/Cat6a structured cabling runs terminated to patch panels and keystone jacks</li>
+            <li>Tested, labeled, and documented drops with clean rack and cable management</li>
+            <li>Managed switch configuration with VLAN segmentation for staff, guest, VoIP, and IoT traffic</li>
+            <li>PoE planning for wireless access points, IP cameras, and VoIP handsets</li>
+            <li>Wi-Fi coverage planning, access point placement, and WPA2/WPA3 Enterprise or isolated guest SSIDs</li>
+            <li>Firewall and router setup, ISP handoff, and DHCP/DNS configuration</li>
+          </ul>
+        </details>
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">Network Troubleshooting<span class="chev" aria-hidden="true"></span></h3>
+            <p>Fast diagnosis and fixes when connectivity goes down or the network slows to a crawl.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Structured OSI layer 1–7 troubleshooting from physical cabling to application</li>
+            <li>Packet capture and traffic analysis with Wireshark to pinpoint latency, retransmissions, and packet loss</li>
+            <li>DNS, DHCP, IP conflict, and routing issue resolution</li>
+            <li>VLAN, trunk, and switch port misconfiguration diagnosis</li>
+            <li>Wi-Fi interference, channel overlap, and roaming analysis</li>
+            <li>WAN failover and redundancy testing, with root-cause documentation after every incident</li>
+          </ul>
+        </details>
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">IT Support &amp; Consulting<span class="chev" aria-hidden="true"></span></h3>
+            <p>Microsoft 365 setup, device management, security hardening, and practical advice on the right tech for your team.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Microsoft 365 tenant build-outs: Exchange Online, SharePoint, OneDrive, and Teams</li>
+            <li>Email authentication and deliverability: MX, SPF, DKIM, and DMARC records</li>
+            <li>Entra ID, Conditional Access, and MFA/SSO policy design</li>
+            <li>Intune compliance policies and Autopilot zero-touch provisioning for new devices</li>
+            <li>PowerShell and Python automation for user, license, and device reporting</li>
+            <li>Hardware standards, procurement guidance, and a technology roadmap sized to your budget</li>
+          </ul>
+        </details>
+        <details class="tile service">
+          <summary>
+            <h3 class="svc-head">Web Design &amp; Development<span class="chev" aria-hidden="true"></span></h3>
+            <p>Custom, fast-loading websites designed to make a strong first impression, rank on Google, and turn visitors into customers.</p>
+          </summary>
+          <ul class="svc-list">
+            <li>Responsive, mobile-first builds with HTML, CSS, JavaScript, React, and Next.js</li>
+            <li>Performance tuned to Core Web Vitals, targeting Lighthouse scores of 90+</li>
+            <li>Technical SEO: schema.org structured data, XML sitemaps, Open Graph previews, and meta optimization</li>
+            <li>Image compression and modern formats (WebP) for fast load times</li>
+            <li>Domain, DNS, SSL, and hosting setup with Git-based deployment</li>
+            <li>Contact forms, Google Analytics (GA4), and conversion tracking integration</li>
+          </ul>
+        </details>
+      </div>
+      <p class="center">
+        <a class="btn" href="mailto:singhmaninder1245@gmail.com?subject=Project%20inquiry">Get in Touch</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year">2026</span> Maninder Singh &nbsp;|&nbsp;
+    <a href="#top">Back to Top</a>
+  </footer>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Dark mode toggle
+      var root = document.documentElement;
+      var btn = document.querySelector('.theme-toggle');
+      function syncBtn() {
+        var dark = root.getAttribute('data-theme') === 'dark';
+        btn.textContent = dark ? '☀️' : '🌙';
+        btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+      syncBtn();
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        syncBtn();
+      });
+
+      // Phones: scroll the nav so the current page's link is visible
+      var ul = document.querySelector('.nav-links');
+      ul.scrollLeft = ul.scrollWidth;
+    })();
+  </script>
+</body>
+</html>
